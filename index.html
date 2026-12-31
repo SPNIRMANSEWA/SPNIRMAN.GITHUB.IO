@@ -4,2030 +4,705 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>SP Nirman Sewa | Engineering, Construction & Real Estate</title>
-
-<meta name="description" content="SP Nirman Sewa provides residential house construction, Nepali traditional house design, modern architecture, engineering and real estate services in Nepal.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<title>SP Nirman Sewa | Construction & Real Estate</title>
 
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
 <style>
-
-/* =====================
-   GENERAL DESIGN
-===================== */
-
 :root {
-    --green: #174b3b;
-    --dark: #102d25;
-    --gold: #dba344;
-    --light: #f5f6f2;
-    --white: #ffffff;
-    --gray: #747b76;
+  --green: #174c38;
+  --gold: #d9a441;
+  --light: #f5f7f4;
+  --dark: #202923;
 }
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
 body {
-    font-family: 'Poppins', sans-serif;
-    background: var(--light);
-    color: #222;
+  font-family: Arial, sans-serif;
+  color:var(--dark);
+  line-height:1.6;
 }
-
-.nepali {
-    font-family: 'Noto Sans Devanagari', sans-serif;
-}
-
-.container {
-    width: 90%;
-    max-width: 1200px;
-    margin: auto;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-section {
-    padding: 85px 0;
-}
-
-.section-title {
-    text-align: center;
-    margin-bottom: 45px;
-}
-
-.section-title h2 {
-    color: var(--green);
-    font-size: 34px;
-    margin-bottom: 10px;
-}
-
-.section-title p {
-    color: var(--gray);
-    font-size: 14px;
-}
-
-.section-title .nepali {
-    color: var(--gold);
-    margin-top: 8px;
-}
-
-.line {
-    height: 4px;
-    width: 65px;
-    background: var(--gold);
-    margin: 15px auto;
-}
-
-/* =====================
-   TOP BAR
-===================== */
-
-.topbar {
-    background: var(--dark);
-    color: white;
-    padding: 10px 0;
-    font-size: 12px;
-}
-
-.topbar .container {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 10px;
-}
-
-.topbar i {
-    color: var(--gold);
-    margin-right: 7px;
-}
-
-/* =====================
-   NAVIGATION
-===================== */
-
+a { text-decoration:none; color:inherit; }
 header {
-    background: white;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    box-shadow: 0 3px 15px #00000012;
+  background:white;
+  position:sticky;
+  top:0;
+  z-index:100;
+  box-shadow:0 2px 12px #0001;
 }
-
 .navbar {
-    min-height: 82px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px;
+  max-width:1200px;
+  margin:auto;
+  padding:14px 22px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
 }
-
 .logo {
-    color: var(--green);
-    font-size: 25px;
-    font-weight: 800;
-    line-height: 1.2;
-    white-space: nowrap;
+  color:var(--green);
+  font-size:25px;
+  font-weight:800;
 }
-
-.logo span {
-    color: var(--gold);
+.logo span { color:var(--gold); }
+nav {
+  display:flex;
+  gap:20px;
+  align-items:center;
 }
-
-.logo small {
-    display: block;
-    font-size: 9px;
-    letter-spacing: 2px;
-    color: #777;
-    font-weight: 500;
-}
-
-.nav-links {
-    display: flex;
-    gap: 19px;
-    list-style: none;
-}
-
-.nav-links a {
-    font-size: 12px;
-    font-weight: 600;
-    transition: .3s;
-}
-
-.nav-links a:hover {
-    color: var(--gold);
-}
-
+nav a { font-size:14px; font-weight:600; }
+nav a:hover { color:var(--gold); }
 .menu-btn {
-    display: none;
-    border: 0;
-    background: none;
-    font-size: 25px;
-    cursor: pointer;
+  display:none;
+  font-size:25px;
+  border:0;
+  background:none;
+  cursor:pointer;
 }
-
-/* =====================
-   BUTTONS
-===================== */
-
 .btn {
-    display: inline-block;
-    background: var(--gold);
-    color: white;
-    padding: 13px 23px;
-    border: none;
-    border-radius: 4px;
-    font-size: 12px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: .3s;
+  display:inline-block;
+  background:var(--gold);
+  color:#17251d;
+  padding:12px 23px;
+  border-radius:5px;
+  font-weight:700;
+  margin:7px 5px 7px 0;
 }
-
-.btn:hover {
-    background: var(--green);
-    transform: translateY(-3px);
-}
-
+.btn:hover { background:#efbd5e; }
 .btn-green {
-    background: var(--green);
+  background:var(--green);
+  color:white;
 }
-
-.btn-outline {
-    background: transparent;
-    border: 1px solid white;
-    margin-left: 8px;
-}
-
-/* =====================
-   HERO SECTION
-===================== */
-
 .hero {
-    min-height: 650px;
-    display: flex;
-    align-items: center;
-    color: white;
-
-    background:
-    linear-gradient(90deg,
-    rgba(10,35,27,.93),
-    rgba(10,35,27,.48)),
-
-    url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=85')
-    center/cover;
+  min-height:590px;
+  display:flex;
+  align-items:center;
+  color:white;
+  background:
+  linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.18)),
+  url("https://www.nirmanpati.com/uploads/posts/lekhnath-1724134624.jpg")
+  center/cover no-repeat;
 }
-
 .hero-content {
-    max-width: 720px;
+  max-width:1200px;
+  width:100%;
+  margin:auto;
+  padding:65px 25px;
 }
-
-.hero-label {
-    color: var(--gold);
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: 3px;
-}
-
 .hero h1 {
-    font-size: clamp(38px, 6vw, 66px);
-    line-height: 1.2;
-    margin: 20px 0;
-    font-weight: 800;
+  font-size:clamp(36px,5vw,62px);
+  max-width:720px;
+  line-height:1.15;
+  margin-bottom:20px;
 }
-
-.hero h1 span {
-    color: var(--gold);
-}
-
 .hero p {
-    color: #e0e7e1;
-    font-size: 14px;
-    line-height: 2;
-    margin-bottom: 28px;
-    max-width: 600px;
+  max-width:620px;
+  font-size:18px;
+  margin-bottom:18px;
 }
-
-.hero .nepali {
-    font-size: 18px;
-    color: #f2d9a8;
-    margin-bottom: 20px;
+.tag {
+  color:var(--gold);
+  font-weight:bold;
+  letter-spacing:2px;
+  text-transform:uppercase;
 }
-
-/* =====================
-   ABOUT
-===================== */
-
+section { padding:75px 22px; }
+.container { max-width:1200px; margin:auto; }
+.section-title {
+  text-align:center;
+  margin-bottom:40px;
+}
+.section-title h2 {
+  font-size:34px;
+  color:var(--green);
+}
+.section-title p { color:#66736b; }
 .about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 45px;
-    align-items: center;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:35px;
+  align-items:center;
 }
-
-.about-image img {
-    width: 100%;
-    height: 420px;
-    object-fit: cover;
-    border-radius: 8px;
+.about-grid img {
+  width:100%;
+  height:390px;
+  object-fit:cover;
+  border-radius:10px;
 }
-
-.about-content h2 {
-    color: var(--green);
-    font-size: 33px;
-    margin: 12px 0;
+.about-grid h2 {
+  color:var(--green);
+  font-size:32px;
+  margin-bottom:15px;
 }
-
-.about-content p {
-    color: var(--gray);
-    font-size: 13px;
-    line-height: 2;
-    margin-bottom: 15px;
+.about-grid p { margin-bottom:13px; }
+.light { background:var(--light); }
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:24px;
 }
-
-.about-content .nepali {
-    color: var(--green);
-    font-size: 15px;
+.card {
+  background:white;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 5px 20px #0000000d;
+  transition:.25s;
 }
-
-/* =====================
-   HOUSE TYPES
-===================== */
-
-.houses {
-    background: white;
+.card:hover { transform:translateY(-5px); }
+.card img {
+  width:100%;
+  height:220px;
+  object-fit:cover;
 }
-
-.house-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 23px;
+.card-body { padding:22px; }
+.card h3 {
+  color:var(--green);
+  margin-bottom:8px;
 }
-
-.house-card {
-    background: white;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 4px 20px #0000000d;
-    transition: .3s;
-}
-
-.house-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 10px 30px #00000018;
-}
-
-.house-card img {
-    width: 100%;
-    height: 230px;
-    object-fit: cover;
-}
-
-.house-info {
-    padding: 20px;
-}
-
-.house-info h3 {
-    font-size: 19px;
-    color: var(--green);
-    margin-bottom: 8px;
-}
-
-.house-info p {
-    color: var(--gray);
-    font-size: 12px;
-    line-height: 1.8;
-    margin-bottom: 13px;
-}
-
-.house-info .nepali {
-    color: #9b722d;
-    font-size: 13px;
-}
-
-.house-info a {
-    color: var(--gold);
-    font-weight: 700;
-    font-size: 12px;
-}
-
-/* =====================
-   NEPALI ARCHITECTURE
-===================== */
-
-.nepali-section {
-    background: #f0e9dd;
-}
-
-.nepali-banner {
-    background:
-    linear-gradient(90deg, rgba(20,45,34,.92), rgba(20,45,34,.55)),
-    url('https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1600&q=85')
-    center/cover;
-
-    padding: 75px 40px;
-    color: white;
-    border-radius: 8px;
-}
-
-.nepali-banner h2 {
-    font-size: 36px;
-    margin-bottom: 15px;
-}
-
-.nepali-banner p {
-    max-width: 650px;
-    font-size: 14px;
-    line-height: 2;
-    margin-bottom: 20px;
-}
-
-/* =====================
-   SERVICES
-===================== */
-
+.card p { color:#657168; font-size:14px; }
 .services {
-    background: var(--green);
-    color: white;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:18px;
 }
-
-.services .section-title h2 {
-    color: white;
+.service {
+  padding:25px;
+  background:white;
+  border-left:4px solid var(--gold);
+  border-radius:7px;
+  box-shadow:0 4px 15px #0000000b;
 }
-
-.services .section-title p {
-    color: #d3ddd5;
+.service h3 { color:var(--green); margin-bottom:8px; }
+.service .symbol { font-size:30px; }
+.banner {
+  color:white;
+  text-align:center;
+  background:
+  linear-gradient(#123b2de0,#123b2de0),
+  url("https://www.thenepaltravelguide.com/area/assets/img/tehrathum.webp")
+  center/cover;
 }
-
-.service-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.service-card {
-    padding: 28px;
-    border: 1px solid #ffffff30;
-    border-radius: 8px;
-    transition: .3s;
-}
-
-.service-card:hover {
-    background: #ffffff12;
-    transform: translateY(-5px);
-}
-
-.service-card i {
-    font-size: 32px;
-    color: var(--gold);
-    margin-bottom: 18px;
-}
-
-.service-card h3 {
-    margin-bottom: 12px;
-    font-size: 18px;
-}
-
-.service-card p {
-    color: #d1ddd4;
-    font-size: 12px;
-    line-height: 1.9;
-}
-
-/* =====================
-   LAND & REAL ESTATE
-===================== */
-
-.land {
-    background: white;
-}
-
-.land-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-}
-
-.land-card {
-    background: white;
-    border: 1px solid #e5e8e4;
-    border-radius: 8px;
-    overflow: hidden;
-}
-
-.land-card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-}
-
-.land-info {
-    padding: 20px;
-}
-
-.land-info h3 {
-    color: var(--green);
-    font-size: 19px;
-    margin-bottom: 10px;
-}
-
-.land-info p {
-    font-size: 12px;
-    color: var(--gray);
-    margin-bottom: 10px;
-    line-height: 1.8;
-}
-
-.land-info .price {
-    color: #bd852b;
-    font-weight: 700;
-    font-size: 15px;
-}
-
-/* =====================
-   REAL ESTATE FILTER
-===================== */
-
+.banner h2 { font-size:35px; margin-bottom:12px; }
+.banner p { max-width:750px; margin:auto; }
 .filter-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    flex-wrap: wrap;
-    margin-bottom: 30px;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-bottom:30px;
 }
-
 .filter-buttons button {
-    padding: 10px 20px;
-    border: 1px solid var(--green);
-    background: white;
-    color: var(--green);
-    border-radius: 4px;
-    cursor: pointer;
+  border:1px solid var(--green);
+  background:white;
+  color:var(--green);
+  padding:10px 17px;
+  border-radius:5px;
+  cursor:pointer;
 }
-
 .filter-buttons button.active,
 .filter-buttons button:hover {
-    background: var(--green);
-    color: white;
+  background:var(--green);
+  color:white;
 }
-
-.property-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
+.property { display:block; }
+.property.hide { display:none; }
+.contact-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:35px;
 }
-
-.property-card {
-    background: white;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 4px 20px #0000000d;
+.contact-info {
+  background:var(--green);
+  color:white;
+  border-radius:10px;
+  padding:30px;
 }
-
-.property-card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
+.contact-info h3 { color:var(--gold); margin-bottom:15px; }
+.contact-info p { margin:13px 0; }
+form {
+  display:grid;
+  gap:13px;
 }
-
-.property-info {
-    padding: 20px;
+input,select,textarea {
+  width:100%;
+  padding:13px;
+  border:1px solid #d6ddd7;
+  border-radius:5px;
+  font:inherit;
 }
-
-.property-info h3 {
-    color: var(--green);
-    font-size: 18px;
-    margin-bottom: 10px;
+textarea { min-height:120px; resize:vertical; }
+form button {
+  border:0;
+  cursor:pointer;
+  font:inherit;
 }
-
-.property-info p {
-    color: var(--gray);
-    font-size: 12px;
-    line-height: 1.9;
+.map iframe {
+  width:100%;
+  height:400px;
+  border:0;
+  border-radius:10px;
 }
-
-/* =====================
-   WHY US
-===================== */
-
-.why {
-    background: #edf1eb;
-}
-
-.why-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-}
-
-.why-card {
-    background: white;
-    padding: 25px 15px;
-    text-align: center;
-    border-radius: 8px;
-}
-
-.why-card i {
-    font-size: 32px;
-    color: var(--gold);
-    margin-bottom: 15px;
-}
-
-.why-card h3 {
-    color: var(--green);
-    font-size: 15px;
-    margin-bottom: 10px;
-}
-
-.why-card p {
-    font-size: 11px;
-    color: var(--gray);
-    line-height: 1.8;
-}
-
-/* =====================
-   ENQUIRY FORM
-===================== */
-
-.enquiry {
-    background: var(--dark);
-}
-
-.enquiry-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 45px;
-    align-items: center;
-}
-
-.enquiry-text {
-    color: white;
-}
-
-.enquiry-text h2 {
-    font-size: 37px;
-    margin-bottom: 20px;
-}
-
-.enquiry-text p {
-    color: #d4ddd7;
-    font-size: 13px;
-    line-height: 2;
-}
-
-.enquiry-form {
-    background: white;
-    padding: 30px;
-    border-radius: 8px;
-}
-
-.enquiry-form h3 {
-    font-size: 24px;
-    color: var(--green);
-    margin-bottom: 20px;
-}
-
-.enquiry-form input,
-.enquiry-form select,
-.enquiry-form textarea {
-    width: 100%;
-    padding: 13px;
-    margin-bottom: 13px;
-    border: 1px solid #ddd;
-    border-radius: 4px;
-    outline: none;
-    font-size: 12px;
-}
-
-.enquiry-form input:focus,
-.enquiry-form textarea:focus,
-.enquiry-form select:focus {
-    border-color: var(--gold);
-}
-
-.enquiry-form textarea {
-    height: 110px;
-    resize: vertical;
-}
-
-/* =====================
-   LOCATION
-===================== */
-
-.map-grid {
-    display: grid;
-    grid-template-columns: .8fr 1.2fr;
-    gap: 30px;
-}
-
-.map-details h3 {
-    color: var(--green);
-    font-size: 25px;
-    margin-bottom: 20px;
-}
-
-.map-details p {
-    color: var(--gray);
-    font-size: 13px;
-    line-height: 2.2;
-    margin-bottom: 12px;
-}
-
-.map-details i {
-    color: var(--gold);
-    margin-right: 10px;
-}
-
-.map-frame iframe {
-    width: 100%;
-    height: 350px;
-    border: 0;
-    border-radius: 8px;
-}
-
-/* =====================
-   FOOTER
-===================== */
-
 footer {
-    background: #0b211a;
-    color: white;
-    padding: 55px 0 20px;
+  background:#102c21;
+  color:white;
+  padding:35px 22px;
+  text-align:center;
 }
-
-.footer-grid {
-    display: grid;
-    grid-template-columns: 1.5fr 1fr 1fr 1fr;
-    gap: 30px;
-    padding-bottom: 35px;
+footer p { color:#cbd7cf; margin-top:8px; }
+.whatsapp {
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  z-index:200;
+  background:#25d366;
+  color:white;
+  padding:14px 18px;
+  border-radius:50px;
+  font-weight:bold;
+  box-shadow:0 4px 15px #0003;
 }
-
-footer h3 {
-    color: var(--gold);
-    font-size: 17px;
-    margin-bottom: 20px;
+@media(max-width:850px) {
+  .menu-btn { display:block; }
+  nav {
+    display:none;
+    position:absolute;
+    top:65px;
+    left:0;
+    right:0;
+    background:white;
+    flex-direction:column;
+    padding:20px;
+    box-shadow:0 5px 12px #0002;
+  }
+  nav.open { display:flex; }
+  .about-grid,.contact-grid { grid-template-columns:1fr; }
+  .hero { min-height:520px; }
 }
-
-footer p,
-footer a {
-    color: #c0cbc4;
-    font-size: 12px;
-    line-height: 2.1;
-}
-
-footer a {
-    display: block;
-}
-
-footer a:hover {
-    color: var(--gold);
-}
-
-.copyright {
-    border-top: 1px solid #ffffff25;
-    padding-top: 20px;
-    text-align: center;
-    font-size: 12px;
-    color: #aab7ae;
-}
-
-/* =====================
-   RESPONSIVE
-===================== */
-
-@media(max-width:1000px) {
-
-    .nav-links {
-        gap: 10px;
-    }
-
-    .nav-links a {
-        font-size: 10px;
-    }
-
-    .why-grid {
-        grid-template-columns: repeat(2,1fr);
-    }
-
-    .footer-grid {
-        grid-template-columns: repeat(2,1fr);
-    }
-}
-
-@media(max-width:750px) {
-
-    .menu-btn {
-        display: block;
-    }
-
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 82px;
-        left: 0;
-        width: 100%;
-        background: white;
-        padding: 20px 5%;
-        flex-direction: column;
-        box-shadow: 0 10px 15px #00000015;
-    }
-
-    .nav-links.show {
-        display: flex;
-    }
-
-    .nav-links a {
-        font-size: 13px;
-    }
-
-    .hero {
-        min-height: 550px;
-    }
-
-    .about-grid,
-    .enquiry-grid,
-    .map-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .house-grid,
-    .land-grid,
-    .service-grid,
-    .property-grid {
-        grid-template-columns: repeat(2,1fr);
-    }
-
-    .hero h1 {
-        font-size: 40px;
-    }
-}
-
-@media(max-width:480px) {
-
-    .house-grid,
-    .land-grid,
-    .service-grid,
-    .property-grid,
-    .why-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .section-title h2 {
-        font-size: 26px;
-    }
-
-    .hero h1 {
-        font-size: 35px;
-    }
-
-    .hero .btn {
-        margin-bottom: 10px;
-    }
-
-    .about-image img {
-        height: 280px;
-    }
-
-    .footer-grid {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .nepali-banner {
-        padding: 45px 20px;
-    }
-
-    .nepali-banner h2 {
-        font-size: 27px;
-    }
-}
-
 </style>
 </head>
 
 <body>
 
-<!-- TOP BAR -->
-
-<div class="topbar">
-<div class="container">
-
-<div>
-<i class="fa-solid fa-phone"></i>
-+977 9800000000
-
-&nbsp;&nbsp;
-
-<i class="fa-solid fa-envelope"></i>
-info@spnirmansewa.com
-</div>
-
-<div class="nepali">
-नेपालको भरपर्दो निर्माण तथा इन्जिनियरिङ सेवा
-</div>
-
-</div>
-</div>
-
-
-<!-- NAVIGATION -->
-
 <header>
-
-<div class="container navbar">
-
-<a href="#home" class="logo">
-SP <span>NIRMAN SEWA</span>
-<small>ENGINEERING • CONSTRUCTION • REAL ESTATE</small>
-</a>
-
-<button class="menu-btn" aria-label="Open navigation">
-<i class="fa-solid fa-bars"></i>
-</button>
-
-<ul class="nav-links">
-
-<li><a href="#home">HOME</a></li>
-
-<li><a href="#about">ABOUT</a></li>
-
-<li><a href="#houses">HOUSE TYPES</a></li>
-
-<li><a href="#services">CONSTRUCTION</a></li>
-
-<li><a href="#land">LAND</a></li>
-
-<li><a href="#properties">REAL ESTATE</a></li>
-
-<li><a href="#enquiry">ENQUIRY</a></li>
-
-<li><a href="#location">LOCATION</a></li>
-
-</ul>
-
-</div>
+  <div class="navbar">
+    <a href="#home" class="logo">SP <span>Nirman Sewa</span></a>
+    <button class="menu-btn" aria-label="Open menu">☰</button>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#houses">House Types</a>
+      <a href="#services">Services</a>
+      <a href="#properties">Land & Property</a>
+      <a href="#contact">Enquiry</a>
+      <a href="#location">Location</a>
+    </nav>
+  </div>
 </header>
 
-
-<!-- HERO SECTION -->
-
-<section class="hero" id="home">
-
-<div class="container">
-
-<div class="hero-content">
-
-<div class="hero-label">
-YOUR DREAM HOME, OUR RESPONSIBILITY
+<!-- HERO -->
+<div class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">Building Dreams, Creating Trust</div>
+    <h1>Your Dream Home Starts With SP Nirman Sewa</h1>
+    <p>
+      From traditional Nepali homes to modern residential buildings,
+      we help you plan, design and construct your dream property.
+    </p>
+    <a href="#contact" class="btn">Request an Enquiry</a>
+    <a href="#houses" class="btn btn-green">Explore House Designs</a>
+  </div>
 </div>
-
-<h1>
-BUILDING YOUR
-DREAMS INTO
-<span>REALITY.</span>
-</h1>
-
-<p class="nepali">
-तपाईंको सपना, हाम्रो निर्माण।
-</p>
-
-<p>
-SP Nirman Sewa provides professional engineering,
-residential house construction, architectural design,
-land consultation and real estate solutions.
-From traditional Nepali houses to modern architecture,
-we help build homes for your future.
-</p>
-
-<a href="#enquiry" class="btn">
-GET FREE CONSULTATION
-<i class="fa-solid fa-arrow-right"></i>
-</a>
-
-<a href="#houses" class="btn btn-outline">
-EXPLORE HOUSE DESIGNS
-</a>
-
-</div>
-
-</div>
-
-</section>
-
 
 <!-- ABOUT -->
-
 <section id="about">
-
-<div class="container about-grid">
-
-<div class="about-image">
-
-<img
-src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85"
-alt="Residential house construction">
-
-</div>
-
-<div class="about-content">
-
-<div style="color:var(--gold);font-weight:700;letter-spacing:2px;font-size:12px">
-ABOUT SP NIRMAN SEWA
-</div>
-
-<h2>
-Engineering Excellence & Quality Construction
-</h2>
-
-<p class="nepali">
-गुणस्तरीय निर्माण, विश्वासिलो सेवा र आधुनिक प्रविधि।
-</p>
-
-<p>
-SP Nirman Sewa is dedicated to residential construction,
-engineering, architectural design and real estate services
-in Nepal.
-</p>
-
-<p>
-We provide complete solutions including house planning,
-structural engineering, construction management,
-renovation, land consultation and property services.
-</p>
-
-<a href="#services" class="btn">
-EXPLORE OUR SERVICES
-</a>
-
-</div>
-
-</div>
-
+  <div class="container about-grid">
+    <img
+      src="https://www.hotelsevenstar.com.np/images/nearby/Bua9A-village.jpg"
+      alt="Traditional Nepali Tharu house"
+    >
+    <div>
+      <div class="tag">Welcome to SP Nirman Sewa</div>
+      <h2>Building Quality Homes for Better Living</h2>
+      <p>
+        SP Nirman Sewa is focused on residential house design,
+        engineering, construction and real estate services.
+      </p>
+      <p>
+        We aim to provide practical designs, quality construction
+        and dependable support throughout your building journey.
+      </p>
+      <p>
+        Whether you prefer a traditional Nepali-style home or a
+        contemporary modern house, we can help you plan your project.
+      </p>
+      <a href="#contact" class="btn">Talk to Our Team</a>
+    </div>
+  </div>
 </section>
-
 
 <!-- HOUSE TYPES -->
-
-<section class="houses" id="houses">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>OUR HOUSE DESIGNS</h2>
-
-<div class="line"></div>
-
-<p>
-Traditional Nepali architecture and modern residential homes.
-</p>
-
-<p class="nepali">
-नेपाली परम्परागतदेखि आधुनिक घर निर्माणसम्म।
-</p>
-
-</div>
-
-<div class="house-grid">
-
-
-<!-- NEPALI HOUSE -->
-
-<div class="house-card">
-
-<img
-src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=800&q=85"
-alt="Traditional Nepali inspired home">
-
-<div class="house-info">
-
-<h3>Traditional Nepali House</h3>
-
-<p class="nepali">
-परम्परागत नेपाली घर
-</p>
-
-<p>
-Traditional-inspired residential design
-with cultural architectural elements
-and comfortable modern facilities.
-</p>
-
-<a href="#enquiry">ENQUIRE NOW →</a>
-
-</div>
-</div>
-
-
-<!-- NEWARI HOUSE -->
-
-<div class="house-card">
-
-<img
-src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=85"
-alt="Traditional timber and brick house">
-
-<div class="house-info">
-
-<h3>Newari Style House</h3>
-
-<p class="nepali">
-नेवारी शैलीको घर
-</p>
-
-<p>
-Inspired by traditional brick facades,
-timber windows and cultural architectural
-character.
-</p>
-
-<a href="#enquiry">ENQUIRE NOW →</a>
-
-</div>
-</div>
-
-
-<!-- MODERN HOUSE -->
-
-<div class="house-card">
-
-<img
-src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85"
-alt="Modern house">
-
-<div class="house-info">
-
-<h3>Modern Residential House</h3>
-
-<p class="nepali">
-आधुनिक आवासीय घर
-</p>
-
-<p>
-Contemporary house designs with elegant
-finishing, modern facilities and
-functional spaces.
-</p>
-
-<a href="#enquiry">ENQUIRE NOW →</a>
-
-</div>
-</div>
-
-
-<!-- DUPLEX -->
-
-<div class="house-card">
-
-<img
-src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=85"
-alt="Duplex house">
-
-<div class="house-info">
-
-<h3>Duplex House</h3>
-
-<p class="nepali">
-डुप्लेक्स घर
-</p>
-
-<p>
-Two-level residential design with
-practical living areas and
-independent spaces.
-</p>
-
-<a href="#enquiry">ENQUIRE NOW →</a>
-
-</div>
-</div>
-
-
-<!-- BUNGALOW -->
-
-<div class="house-card">
-
-<img
-src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=85"
-alt="Luxury bungalow">
-
-<div class="house-info">
-
-<h3>Luxury Bungalow</h3>
-
-<p class="nepali">
-लक्जरी बंगला
-</p>
-
-<p>
-Premium residential architecture
-with spacious rooms and
-beautiful exterior design.
-</p>
-
-<a href="#enquiry">ENQUIRE NOW →</a>
-
-</div>
-</div>
-
-
-<!-- CUSTOM -->
-
-<div class="house-card">
-
-<img
-src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=85"
-alt="Custom residential house">
-
-<div class="house-info">
-
-<h3>Custom Designed House</h3>
-
-<p class="nepali">
-तपाईंको आवश्यकता अनुसार घर
-</p>
-
-<p>
-Personalized house planning according
-to your land, lifestyle and
-construction budget.
-</p>
-
-<a href="#enquiry">ENQUIRE NOW →</a>
-
-</div>
-</div>
-
-</div>
-
-</div>
-
+<section class="light" id="houses">
+  <div class="container">
+    <div class="section-title">
+      <div class="tag">Our House Designs</div>
+      <h2>Choose Your Dream House</h2>
+      <p>Traditional Nepali character or modern architectural design.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <img
+          src="https://www.nirmanpati.com/uploads/posts/lekhnath-1724134624.jpg"
+          alt="Traditional Nepali courtyard house"
+        >
+        <div class="card-body">
+          <h3>Traditional Nepali House</h3>
+          <p>
+            Inspired by Nepali heritage, traditional courtyards,
+            local materials and distinctive architectural details.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://www.thenepaltravelguide.com/area/assets/img/tehrathum.webp"
+          alt="Traditional Nepali farmhouse"
+        >
+        <div class="card-body">
+          <h3>Nepali Village Style</h3>
+          <p>
+            A warm home concept inspired by traditional Nepali
+            rural architecture and natural surroundings.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85"
+          alt="Modern residential house"
+        >
+        <div class="card-body">
+          <h3>Modern Residential House</h3>
+          <p>
+            Contemporary architecture, attractive elevations,
+            functional rooms and modern living spaces.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85"
+          alt="Modern luxury house"
+        >
+        <div class="card-body">
+          <h3>Luxury House Design</h3>
+          <p>
+            Elegant residential concepts with spacious interiors,
+            balconies and premium exterior finishes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
-
-<!-- NEPALI ARCHITECTURE -->
-
-<section class="nepali-section">
-
-<div class="container">
-
-<div class="nepali-banner">
-
-<h2 class="nepali">
-नेपाली कला र संस्कृतिको पहिचानसहित घर निर्माण
-</h2>
-
-<p>
-We respect Nepal's architectural heritage.
-Our traditional house concepts combine
-local architectural inspiration, cultural
-character and modern construction practices.
-</p>
-
-<a href="#enquiry" class="btn">
-DISCUSS YOUR HOUSE DESIGN
-</a>
-
-</div>
-
-</div>
-
+<!-- NEPALI ARCHITECTURE BANNER -->
+<section class="banner">
+  <div class="container">
+    <h2>Our Heritage, Our Homes</h2>
+    <p>
+      We believe a home should reflect your lifestyle and identity.
+      Bring together Nepali architectural inspiration and modern
+      engineering for a home that feels truly yours.
+    </p>
+  </div>
 </section>
 
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-title">
+      <div class="tag">What We Do</div>
+      <h2>Our Construction & Engineering Services</h2>
+      <p>Support for your project from planning to completion.</p>
+    </div>
 
-<!-- CONSTRUCTION SERVICES -->
-
-<section class="services" id="services">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>ENGINEERING & CONSTRUCTION SERVICES</h2>
-
-<div class="line"></div>
-
-<p>
-Complete construction and engineering solutions.
-</p>
-
-<p class="nepali">
-घर निर्माणदेखि इन्जिनियरिङ सेवासम्म।
-</p>
-
-</div>
-
-<div class="service-grid">
-
-
-<div class="service-card">
-
-<i class="fa-solid fa-drafting-compass"></i>
-
-<h3>Architectural Design</h3>
-
-<p>
-2D floor plans, 3D house design,
-elevation design and architectural drawings.
-</p>
-
-</div>
-
-
-<div class="service-card">
-
-<i class="fa-solid fa-building"></i>
-
-<h3>Residential Construction</h3>
-
-<p>
-Complete house construction,
-foundation, structure and finishing work.
-</p>
-
-</div>
-
-
-<div class="service-card">
-
-<i class="fa-solid fa-calculator"></i>
-
-<h3>Structural Engineering</h3>
-
-<p>
-Structural analysis, design,
-engineering drawings and technical consultation.
-</p>
-
-</div>
-
-
-<div class="service-card">
-
-<i class="fa-solid fa-ruler-combined"></i>
-
-<h3>Estimation & BOQ</h3>
-
-<p>
-Quantity estimation, material calculation,
-BOQ preparation and project cost estimation.
-</p>
-
-</div>
-
-
-<div class="service-card">
-
-<i class="fa-solid fa-hammer"></i>
-
-<h3>Renovation & Remodeling</h3>
-
-<p>
-Residential renovation, extension,
-interior improvements and repair work.
-</p>
-
-</div>
-
-
-<div class="service-card">
-
-<i class="fa-solid fa-house-circle-check"></i>
-
-<h3>Turnkey Construction</h3>
-
-<p>
-Complete project management from
-initial planning to final handover.
-</p>
-
-</div>
-
-
-</div>
-
-</div>
-
+    <div class="services">
+      <div class="service">
+        <div class="symbol">📐</div>
+        <h3>Architectural Design</h3>
+        <p>House plans, layouts, elevations and design concepts.</p>
+      </div>
+      <div class="service">
+        <div class="symbol">🏠</div>
+        <h3>House Construction</h3>
+        <p>Residential construction with attention to quality and detail.</p>
+      </div>
+      <div class="service">
+        <div class="symbol">🏗️</div>
+        <h3>Structural Engineering</h3>
+        <p>Structural planning and engineering coordination.</p>
+      </div>
+      <div class="service">
+        <div class="symbol">📊</div>
+        <h3>Estimate & BOQ</h3>
+        <p>Project cost estimates, quantity calculations and BOQ.</p>
+      </div>
+      <div class="service">
+        <div class="symbol">🔨</div>
+        <h3>Renovation</h3>
+        <p>Home improvement, extensions and renovation services.</p>
+      </div>
+      <div class="service">
+        <div class="symbol">🔑</div>
+        <h3>Turnkey Construction</h3>
+        <p>Coordinated construction services for your home project.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
+<!-- LAND AND REAL ESTATE -->
+<section class="light" id="properties">
+  <div class="container">
+    <div class="section-title">
+      <div class="tag">Land & Real Estate</div>
+      <h2>Find Land for Your Dream Home</h2>
+      <p>Explore land and property opportunities in Rupandehi and nearby areas.</p>
+    </div>
 
-<!-- LAND -->
+    <div class="filter-buttons">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="land">Residential Land</button>
+      <button data-filter="house">Houses</button>
+      <button data-filter="commercial">Commercial</button>
+    </div>
 
-<section class="land" id="land">
+    <div class="cards">
+      <div class="card property" data-type="land">
+        <img
+          src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=85"
+          alt="Land and open plot"
+        >
+        <div class="card-body">
+          <h3>Residential Land</h3>
+          <p>Ask us about available residential land and plot options.</p>
+          <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+      </div>
 
-<div class="container">
+      <div class="card property" data-type="house">
+        <img
+          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85"
+          alt="Residential house"
+        >
+        <div class="card-body">
+          <h3>Residential Houses</h3>
+          <p>Discuss available houses and construction opportunities.</p>
+          <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+      </div>
 
-<div class="section-title">
-
-<h2>LAND & PLOT AVAILABLE</h2>
-
-<div class="line"></div>
-
-<p>
-Find the right land for your dream home and investment.
-</p>
-
-<p class="nepali">
-तपाईंको सपनाको घर बनाउन उपयुक्त जग्गा खोज्नुहोस्।
-</p>
-
-</div>
-
-<div class="land-grid">
-
-
-<div class="land-card">
-
-<img
-src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=85"
-alt="Residential land">
-
-<div class="land-info">
-
-<h3>Residential Land</h3>
-
-<p>
-Location: Add actual location
-</p>
-
-<p>
-Suitable for residential house construction.
-</p>
-
-<p class="price">Price: Contact for details</p>
-
-<a href="#enquiry" class="btn">ENQUIRE NOW</a>
-
-</div>
-
-</div>
-
-
-<div class="land-card">
-
-<img
-src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=800&q=85"
-alt="Commercial land">
-
-<div class="land-info">
-
-<h3>Commercial Land</h3>
-
-<p>
-Location: Add actual location
-</p>
-
-<p>
-Suitable for commercial property development.
-</p>
-
-<p class="price">Price: Contact for details</p>
-
-<a href="#enquiry" class="btn">ENQUIRE NOW</a>
-
-</div>
-
-</div>
-
-
-<div class="land-card">
-
-<img
-src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=85"
-alt="Land investment">
-
-<div class="land-info">
-
-<h3>Investment Land</h3>
-
-<p>
-Location: Add actual location
-</p>
-
-<p>
-Explore available land investment opportunities.
-</p>
-
-<p class="price">Price: Contact for details</p>
-
-<a href="#enquiry" class="btn">ENQUIRE NOW</a>
-
-</div>
-
-</div>
-
-
-</div>
-
-</div>
-
+      <div class="card property" data-type="commercial">
+        <img
+          src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85"
+          alt="Commercial building"
+        >
+        <div class="card-body">
+          <h3>Commercial Property</h3>
+          <p>Contact us for commercial property enquiries.</p>
+          <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:25px;color:#66736b;">
+      Note: These are sample categories and images. Add verified
+      property listings, prices and availability before publishing.
+    </p>
+  </div>
 </section>
-
-
-<!-- REAL ESTATE -->
-
-<section id="properties">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>REAL ESTATE & PROPERTY</h2>
-
-<div class="line"></div>
-
-<p>
-Explore residential houses, apartments and available land.
-</p>
-
-</div>
-
-
-<div class="filter-buttons">
-
-<button class="active" data-filter="all">
-ALL PROPERTY
-</button>
-
-<button data-filter="house">
-HOUSES
-</button>
-
-<button data-filter="land">
-LAND
-</button>
-
-<button data-filter="apartment">
-APARTMENTS
-</button>
-
-</div>
-
-
-<div class="property-grid">
-
-
-<div class="property-card" data-category="house">
-
-<img
-src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=85"
-alt="Residential house property">
-
-<div class="property-info">
-
-<h3>Residential House</h3>
-
-<p>Type: Residential Property</p>
-
-<p>Location: Add actual location</p>
-
-<p>Price: Contact for details</p>
-
-</div>
-
-</div>
-
-
-<div class="property-card" data-category="land">
-
-<img
-src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=85"
-alt="Land property">
-
-<div class="property-info">
-
-<h3>Residential Plot</h3>
-
-<p>Type: Residential Land</p>
-
-<p>Location: Add actual location</p>
-
-<p>Price: Contact for details</p>
-
-</div>
-
-</div>
-
-
-<div class="property-card" data-category="apartment">
-
-<img
-src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=85"
-alt="Apartment property">
-
-<div class="property-info">
-
-<h3>Modern Apartment</h3>
-
-<p>Type: Residential Apartment</p>
-
-<p>Location: Add actual location</p>
-
-<p>Price: Contact for details</p>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
 
 <!-- WHY CHOOSE US -->
-
-<section class="why">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>WHY CHOOSE SP NIRMAN SEWA?</h2>
-
-<div class="line"></div>
-
-<p>Quality, trust and professional construction solutions.</p>
-
-</div>
-
-<div class="why-grid">
-
-<div class="why-card">
-
-<i class="fa-solid fa-user-tie"></i>
-
-<h3>Professional Team</h3>
-
-<p>Experienced engineering and construction professionals.</p>
-
-</div>
-
-<div class="why-card">
-
-<i class="fa-solid fa-medal"></i>
-
-<h3>Quality Work</h3>
-
-<p>Focus on quality materials and construction standards.</p>
-
-</div>
-
-<div class="why-card">
-
-<i class="fa-solid fa-handshake"></i>
-
-<h3>Customer Trust</h3>
-
-<p>Transparent communication and customer support.</p>
-
-</div>
-
-<div class="why-card">
-
-<i class="fa-solid fa-house"></i>
-
-<h3>Complete Solutions</h3>
-
-<p>From house design to construction and property services.</p>
-
-</div>
-
-</div>
-
-</div>
-
+<section>
+  <div class="container">
+    <div class="section-title">
+      <div class="tag">Why Choose Us</div>
+      <h2>Your Project Deserves Care</h2>
+    </div>
+    <div class="services">
+      <div class="service">
+        <h3>Quality Focus</h3>
+        <p>Attention to materials, workmanship and project details.</p>
+      </div>
+      <div class="service">
+        <h3>Practical Planning</h3>
+        <p>Design and planning based on your needs and budget.</p>
+      </div>
+      <div class="service">
+        <h3>Local Support</h3>
+        <p>Based in Kotihawa, Tilottama, Rupandehi.</p>
+      </div>
+      <div class="service">
+        <h3>Customer Service</h3>
+        <p>Clear communication throughout your project journey.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
+<!-- CONTACT -->
+<section class="light" id="contact">
+  <div class="container">
+    <div class="section-title">
+      <div class="tag">Get In Touch</div>
+      <h2>Let's Discuss Your Project</h2>
+      <p>Tell us about your house, land or construction requirements.</p>
+    </div>
 
-<!-- ENQUIRY -->
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>SP Nirman Sewa</h3>
+        <p>📍 Tilottama-15, Kotihawa, Rupandehi, Nepal</p>
+        <p>🏠 House Design & Construction</p>
+        <p>📐 Engineering & Estimation</p>
+        <p>🌳 Land & Real Estate Enquiry</p>
+        <p>📞 Phone: [98677112369]</p>
+        <p>✉️ Email: [Add your company email]</p>
+        <a href="#location" class="btn">Find Our Location</a>
+      </div>
 
-<section class="enquiry" id="enquiry">
-
-<div class="container enquiry-grid">
-
-<div class="enquiry-text">
-
-<h2>
-LET'S BUILD YOUR DREAM HOME TOGETHER.
-</h2>
-
-<p class="nepali">
-तपाईंको सपना साकार पार्न हामी तयार छौँ।
-</p>
-
-<br>
-
-<p>
-Are you planning to build a new house?
-Do you need architectural design, structural
-engineering, land or real estate consultation?
-</p>
-
-<br>
-
-<p>
-Contact SP Nirman Sewa and share your
-requirements. Our team can help you
-plan your next project.
-</p>
-
-</div>
-
-
-<form class="enquiry-form" id="enquiryForm">
-
-<h3>PROJECT ENQUIRY FORM</h3>
-
-<input
-type="text"
-id="name"
-placeholder="Full Name"
-required>
-
-<input
-type="tel"
-id="phone"
-placeholder="Mobile Number"
-required>
-
-<input
-type="email"
-id="email"
-placeholder="Email Address">
-
-<select id="service" required>
-
-<option value="">Select Your Service</option>
-
-<option>Traditional Nepali House</option>
-
-<option>Modern House Construction</option>
-
-<option>Architectural Design</option>
-
-<option>Structural Engineering</option>
-
-<option>House Renovation</option>
-
-<option>Land Purchase</option>
-
-<option>Real Estate / Property</option>
-
-<option>Other Enquiry</option>
-
-</select>
-
-<textarea
-id="message"
-placeholder="Describe your requirements..."
-required></textarea>
-
-<button type="submit" class="btn">
-SEND ENQUIRY
-<i class="fa-solid fa-paper-plane"></i>
-</button>
-
-</form>
-
-</div>
-
+      <form id="enquiryForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="tel" id="phone" placeholder="Your Phone Number" required>
+        <select id="service" required>
+          <option value="">Select Service</option>
+          <option>House Design</option>
+          <option>House Construction</option>
+          <option>Structural Engineering</option>
+          <option>Land Purchase</option>
+          <option>Real Estate</option>
+          <option>Other Enquiry</option>
+        </select>
+        <textarea id="message" placeholder="Write your requirements..." required></textarea>
+        <button class="btn btn-green" type="submit">Send Enquiry on WhatsApp</button>
+      </form>
+    </div>
+  </div>
 </section>
-
 
 <!-- LOCATION -->
-
 <section id="location">
+  <div class="container">
+    <div class="section-title">
+      <div class="tag">Visit Our Office</div>
+      <h2>Our Company Location</h2>
+      <p>Tilottama-15, Kotihawa, Rupandehi, Nepal</p>
+    </div>
 
-<div class="container">
+    <div class="map">
+      <iframe
+        title="SP Nirman Sewa location in Kotihawa"
+        src="https://www.google.com/maps?q=Tilottama-15%2C%20Kotihawa%2C%20Rupandehi%2C%20Nepal&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen>
+      </iframe>
+    </div>
 
-<div class="section-title">
-
-<h2>OUR LOCATION</h2>
-
-<div class="line"></div>
-
-<p>Visit SP Nirman Sewa for your construction and property needs.</p>
-
-</div>
-
-
-<div class="map-grid">
-
-<div class="map-details">
-
-<h3>SP Nirman Sewa</h3>
-
-<p>
-<i class="fa-solid fa-location-dot"></i>
-Office: Add your actual office address, Nepal.
-</p>
-
-<p>
-<i class="fa-solid fa-phone"></i>
-+977 9800000000
-</p>
-
-<p>
-<i class="fa-solid fa-envelope"></i>
-info@spnirmansewa.com
-</p>
-
-<p>
-<i class="fa-solid fa-clock"></i>
-Sunday – Friday: 9 AM – 6 PM
-</p>
-
-<a
-href="https://www.google.com/maps/search/?api=1&query=SP+Nirman+Sewa+Nepal"
-target="_blank"
-rel="noopener"
-class="btn">
-
-OPEN GOOGLE MAPS
-
-</a>
-
-</div>
-
-
-<div class="map-frame">
-
-<iframe
-title="SP Nirman Sewa map"
-src="https://www.google.com/maps?q=SP%20Nirman%20Sewa%20Nepal&output=embed"
-loading="lazy">
-</iframe>
-
-</div>
-
-</div>
-
-</div>
-
+    <p style="text-align:center;margin-top:20px;">
+      <a class="btn btn-green"
+         href="https://www.google.com/maps/search/?api=1&query=Tilottama-15%2C+Kotihawa%2C+Rupandehi%2C+Nepal"
+         target="_blank" rel="noopener">
+         Open Location in Google Maps
+      </a>
+    </p>
+  </div>
 </section>
 
-
-<!-- FOOTER -->
-
 <footer>
-
-<div class="container">
-
-<div class="footer-grid">
-
-<div>
-
-<h3>SP NIRMAN SEWA</h3>
-
-<p>
-Engineering, residential house construction,
-traditional Nepali architecture, modern house
-design and real estate solutions.
-</p>
-
-</div>
-
-
-<div>
-
-<h3>QUICK LINKS</h3>
-
-<a href="#home">Home</a>
-
-<a href="#about">About Us</a>
-
-<a href="#houses">House Types</a>
-
-<a href="#services">Construction</a>
-
-<a href="#land">Land</a>
-
-</div>
-
-
-<div>
-
-<h3>OUR SERVICES</h3>
-
-<a href="#services">House Construction</a>
-
-<a href="#services">Architectural Design</a>
-
-<a href="#services">Engineering</a>
-
-<a href="#properties">Real Estate</a>
-
-<a href="#enquiry">Enquiry</a>
-
-</div>
-
-
-<div>
-
-<h3>CONTACT</h3>
-
-<a href="tel:+9779800000000">
-+977 9800000000
-</a>
-
-<a href="mailto:info@spnirmansewa.com">
-info@spnirmansewa.com
-</a>
-
-<a href="#location">
-Nepal
-</a>
-
-</div>
-
-</div>
-
-
-<div class="copyright">
-
-© <span id="year"></span>
-SP Nirman Sewa. All Rights Reserved.
-
-<br>
-
-<span class="nepali">
-तपाईंको सपना, हाम्रो निर्माण।
-</span>
-
-</div>
-
-</div>
-
+  <h2>SP Nirman Sewa</h2>
+  <p>Building Dreams. Creating Trust.</p>
+  <p>Tilottama-15, Kotihawa, Rupandehi, Nepal</p>
+  <p>© <span id="year"></span> SP Nirman Sewa. All Rights Reserved.</p>
 </footer>
 
-
-<!-- =====================
-     JAVASCRIPT + JQUERY
-===================== -->
+<a class="whatsapp" id="whatsappLink" href="#" target="_blank" rel="noopener">
+  WhatsApp Us
+</a>
 
 <script>
-
-// Current year
-
-document.getElementById("year").textContent =
-new Date().getFullYear();
-
-
-// Mobile navigation
-
 $(document).ready(function() {
 
-    $(".menu-btn").click(function() {
+  // Mobile navigation
+  $(".menu-btn").click(function() {
+    $("nav").toggleClass("open");
+  });
 
-        $(".nav-links").toggleClass("show");
+  $("nav a").click(function() {
+    $("nav").removeClass("open");
+  });
 
-        $(this).find("i").toggleClass(
-            "fa-bars fa-xmark"
-        );
+  // Property category filter
+  $(".filter-buttons button").click(function() {
+    let filter = $(this).data("filter");
 
-    });
+    $(".filter-buttons button").removeClass("active");
+    $(this).addClass("active");
 
+    if (filter === "all") {
+      $(".property").removeClass("hide");
+    } else {
+      $(".property").each(function() {
+        $(this).toggleClass("hide", $(this).data("type") !== filter);
+      });
+    }
+  });
 
-    $(".nav-links a").click(function() {
+  // WhatsApp enquiry
+  // Replace this example number with your real WhatsApp number.
+  // Use country code 977 and digits only.
+  const whatsappNumber = "97798XXXXXXXX";
 
-        $(".nav-links").removeClass("show");
+  $("#enquiryForm").submit(function(e) {
+    e.preventDefault();
 
-        $(".menu-btn i")
-        .removeClass("fa-xmark")
-        .addClass("fa-bars");
+    const name = $("#name").val();
+    const phone = $("#phone").val();
+    const service = $("#service").val();
+    const message = $("#message").val();
 
-    });
+    const text =
+      "Hello SP Nirman Sewa,%0A%0A" +
+      "Name: " + encodeURIComponent(name) + "%0A" +
+      "Phone: " + encodeURIComponent(phone) + "%0A" +
+      "Service: " + encodeURIComponent(service) + "%0A" +
+      "Message: " + encodeURIComponent(message);
 
+    if (whatsappNumber.includes("X")) {
+      alert("Please add your company's WhatsApp number in the website code first.");
+      return;
+    }
 
-    // Property category filtering
+    window.open(
+      "https://wa.me/" + whatsappNumber + "?text=" + text,
+      "_blank"
+    );
+  });
 
-    $(".filter-buttons button").click(function() {
+  // WhatsApp floating button
+  $("#whatsappLink").click(function(e) {
+    if (whatsappNumber.includes("X")) {
+      e.preventDefault();
+      alert("Please add your company's WhatsApp number in the website code first.");
+    } else {
+      $(this).attr("href", "https://wa.me/" + whatsappNumber);
+    }
+  });
 
-        let filter = $(this).attr("data-filter");
-
-        $(".filter-buttons button").removeClass("active");
-
-        $(this).addClass("active");
-
-        if(filter === "all") {
-
-            $(".property-card").fadeIn(300);
-
-        } else {
-
-            $(".property-card").hide();
-
-            $('.property-card[data-category="' +
-            filter + '"]').fadeIn(300);
-
-        }
-
-    });
-
-
-    // Enquiry form validation and WhatsApp enquiry
-
-    $("#enquiryForm").submit(function(e) {
-
-        e.preventDefault();
-
-        let name = $("#name").val().trim();
-        let phone = $("#phone").val().trim();
-        let email = $("#email").val().trim();
-        let service = $("#service").val();
-        let message = $("#message").val().trim();
-
-        if(!name || !phone || !service || !message) {
-
-            alert("Please complete all required fields.");
-
-            return;
-
-        }
-
-        /*
-        Replace this number with your actual
-        WhatsApp business number.
-
-        Include Nepal country code 977.
-        Do not include + or spaces.
-        */
-
-        let businessNumber = "9779800000000";
-
-        let text =
-        "SP NIRMAN SEWA - NEW ENQUIRY" +
-        "\n\nName: " + name +
-        "\nPhone: " + phone +
-        "\nEmail: " + email +
-        "\nService: " + service +
-        "\nMessage: " + message;
-
-        let whatsappURL =
-        "https://wa.me/" + businessNumber +
-        "?text=" + encodeURIComponent(text);
-
-        window.open(whatsappURL, "_blank");
-
-    });
-
+  $("#year").text(new Date().getFullYear());
 });
-
 </script>
 
 </body>
